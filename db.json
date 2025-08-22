@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "João",
+      "email": "joao@email.com",
+      "password": "123456"
+    },
+    {
+      "id": "38b7",
+      "email": "joao@email.com",
+      "password": "123456"
+    },
+    {
+      "id": "59c0",
+      "email": "joao@email.com",
+      "password": "123456"
+    },
+    {
+      "id": "cef7",
+      "name": "Adio Machado",
+      "email": "adiowsy@gmail.com",
+      "password": "Dio123456"
+    }
+  ]
+}
